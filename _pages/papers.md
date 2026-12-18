@@ -60,7 +60,7 @@ I have co-authored peer-reviewed publications in top-tier international journals
 
 [5] **J. Perez-Valero**, G. Garcia-Aviles, A. E. Giannopoulos, S. T. Spantideas, A. Skarmeta and S. Kukliński, "[Rethinking AI-Powered Service Orchestration: The Case for Decentralization](/PDFs/papers/conferences/perez2025rethinking.pdf)," 2025 IEEE 11th International Conference on Network Softwarization (NetSoft), Budapest, Hungary, 2025, pp. 13-18
 
-[4] Livia Elena Chatzieleftheriou, **Jesus Perez-Valero**, Jorge Martín-Pérez, and Pablo Serrano. 2024. [Sustainable Provision of URLLC Services for V2N: Analysis and Optimal Configuration](/PDFs/papers/conferences/chatzieleftheriou2024sustainable.pdf). In International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc ’24), October 14–17, 2024, Athens, Greece. ACM, New York, NY, USA. 
+[4] Livia Elena Chatzieleftheriou, **Jesus Perez-Valero**, Jorge Martín-Pérez, and Pablo Serrano. 2024. [Sustainable Provision of URLLC Services for V2N: Analysis and Optimal Configuration](/PDFs/papers/conferences/chatzieleftheriou2024sustainable.pdf). In International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc ’24), October 14–17, 2024, Athens, Greece. ACM, New York, NY, USA. <span class="jcr-badge">CORE A</span> 
 
 [3] Habibi, M. A., Sánchez, A. G., Pavón, I. L., Han, B., Serrano, P., **Pérez-Valero, J.**, ... & Schotten, H. D. (2023). [The Architectural Design of Service Management and Orchestration in 6G Communication Systems](/PDFs/papers/conferences/habibi2023architectural.pdf). IEEE Conference on Computer Communications Workshops (INFOCOM 2023 WKSHPS).
 
