@@ -10,18 +10,16 @@ redirect_from:
 <style>
 .jcr-badge {
   display: inline-block;
-  padding: 1px 5px;
-  margin-left: 4px;
-  font-size: 0.68em;
-  font-weight: 600;
-  line-height: 1.15;
+  padding: 2px 7px;
+  margin-left: 5px;
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 1.3;
   color: #166534;
   background-color: #dcfce7;
   border: 1px solid #bbf7d0;
-  border-radius: 3px;
-  vertical-align: baseline;
-  position: relative;
-  top: -1px;
+  border-radius: 4px;
+  vertical-align: middle;
   letter-spacing: 0.02em;
   white-space: nowrap;
 }
