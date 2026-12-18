@@ -19,6 +19,8 @@ I am currently teaching the following courses at the University of Murcia as an 
   * Electrónica (3º Grado en Física): 2026/2027
 
   * Fundamentos Físicos de la Informática (1º Grado en Ingeniería Informática): 2026/2027
+  
+  * Fundamentos de Física para Biotecnología (1º Grado en Biotecnología): 2026/2027 
 
 
 <!-- ############### Past Courses  ############### -->
