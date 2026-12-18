@@ -16,9 +16,9 @@ redirect_from:
 
 I am currently teaching the following courses at the University of Murcia as an Assistant Professor: 
 
-  * Electrónica (3o Grado en Física): 2026/2027
+  * Electrónica (3º Grado en Física): 2026/2027
 
-  * Fundamentos Físicos de la Informática (1o Grado en Ingeniería Informática): 2026/2027
+  * Fundamentos Físicos de la Informática (1º Grado en Ingeniería Informática): 2026/2027
 
 
 <!-- ############### Past Courses  ############### -->
@@ -27,19 +27,19 @@ I am currently teaching the following courses at the University of Murcia as an 
 
 I was teaching the following courses at the University of Murcia as a Postdoctoral Researcher: 
 
-  * Redes de Datos (3o Grado en Ciencia e Ingeniería de Datos): 2024/2025, 2025/2026
+  * Redes de Datos (3º Grado en Ciencia e Ingeniería de Datos): 2024/2025, 2025/2026
 
-  * Computación Móvil (4o Grado en Ingeniería Informática): 2024/2025, 2025/2026
+  * Computación Móvil (4º Grado en Ingeniería Informática): 2024/2025, 2025/2026
 
-  * Redes de Distribución de Contenidos (4o Grado en Ciencia e Ingeniería de Datos): 2025/2026 (Coord.)
+  * Redes de Distribución de Contenidos (4º Grado en Ciencia e Ingeniería de Datos): 2025/2026 (Coord.)
 
 During my time at UC3M as PhD student, I served as Teaching Assistant for the following courses:
 
-  * Teoría de Redes (2o Grado en Ing. Telemática): 2021/2022, 2022/2023   
+  * Teoría de Redes (2º Grado en Ing. Telemática): 2021/2022, 2022/2023   
 
-  * Redes Inalámbricas y Móviles (3o Grado en Ing. en Tec. de Telecomunicaciones): 2021/2022 
+  * Redes Inalámbricas y Móviles (3º Grado en Ing. en Tec. de Telecomunicaciones): 2021/2022 
 
-  * Arquitectura de Redes y Medio Compartido (2o Grado en Ingeniería de Comunicaciones Móviles y Espaciales): 2022/2023   
+  * Arquitectura de Redes y Medio Compartido (2º Grado en Ingeniería de Comunicaciones Móviles y Espaciales): 2022/2023   
 
 
 

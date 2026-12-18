@@ -7,36 +7,54 @@ redirect_from:
   - /resume
 ---
 
+<style>
+.jcr-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  margin-left: 5px;
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #166534;
+  background-color: #dcfce7;
+  border: 1px solid #bbf7d0;
+  border-radius: 4px;
+  vertical-align: middle;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+</style>
+
 I have co-authored peer-reviewed publications in top-tier international journals and conferences in my field. 
 
 <!-- ############### JOURNALS  ############### -->
 <h1 style="margin-bottom: 0.2em;">Journals</h1>
 <hr style="border: none; border-top: 2px solid; margin: 0 0 10px 0;">
 
-[6] A. Gil-Martínez, **J. Perez-Valero**, J. Sarrazin, G. Valerio, J. L. Gómez-Tornero and A. Skarmeta, "[Hybrid Monopulse-Deep-Learning-Based Blind-Spot Compensation for Full-Azimuthal Leaky-Wave Antenna Systems](/PDFs/papers/journals/gil2026hybrid.pdf)," in IEEE Antennas and Wireless Propagation Letters, doi: 10.1109/LAWP.2026.3705943 
+[7] A. Giannopoulos, **J. Perez-Valero**, S. Spantideas, M. L. Bartsioka, P. Trakadas, and A. Skarmeta, "[Elastic Workload Balancing over the 6G Collaborative Continuum: A Distributed Agent-Based Control Framework](/PDFs/papers/journals/giannopoulos2026balancing.pdf)," in IEEE Network, doi: 10.1109/MNET.2026.3755199 <span class="jcr-badge">JCR Q1</span>
+
+[6] A. Gil-Martínez, **J. Perez-Valero**, J. Sarrazin, G. Valerio, J. L. Gómez-Tornero and A. Skarmeta, "[Hybrid Monopulse-Deep-Learning-Based Blind-Spot Compensation for Full-Azimuthal Leaky-Wave Antenna Systems](/PDFs/papers/journals/gil2026hybrid.pdf)," in IEEE Antennas and Wireless Propagation Letters, doi: 10.1109/LAWP.2026.3705943 <span class="jcr-badge">JCR Q1</span>
  
-[5] **J. Perez-Valero**, G. Garcia-Aviles, A. Skarmeta and T. Chen, "[AI-Powered Orchestration-as-a-Service for 6G Networks: The 6G-CLOUD View](/PDFs/papers/journals/valero2026OaaS.pdf)," in IEEE Communications Standards Magazine, doi: 10.1109/MCOMSTD.2026.3656636 
+[5] **J. Perez-Valero**, G. Garcia-Aviles, A. Skarmeta and T. Chen, "[AI-Powered Orchestration-as-a-Service for 6G Networks: The 6G-CLOUD View](/PDFs/papers/journals/valero2026OaaS.pdf)," in IEEE Communications Standards Magazine, doi: 10.1109/MCOMSTD.2026.3656636 <span class="jcr-badge">JCR Q1</span>
 
-[4] L. E. Chatzieleftheriou, **J. Perez-Valero**, J. Martín-Pérez and P. Serrano, "[Optimal Scaling and Offloading for Sustainable Provision of Reliable V2N Services in Dynamic and Static Scenarios](/PDFs/papers/journals/chatzieleftheriou2025optimal.pdf)," in IEEE Transactions on Network and Service Management, doi: 10.1109/TNSM.2025.3605408 
+[4] L. E. Chatzieleftheriou, **J. Perez-Valero**, J. Martín-Pérez and P. Serrano, "[Optimal Scaling and Offloading for Sustainable Provision of Reliable V2N Services in Dynamic and Static Scenarios](/PDFs/papers/journals/chatzieleftheriou2025optimal.pdf)," in IEEE Transactions on Network and Service Management, doi: 10.1109/TNSM.2025.3605408 <span class="jcr-badge">JCR Q1</span>
 
-[3] **J. Perez-Valero**, P. Serrano, J. Garcia-Reinoso, A. Banchs and X. Costa-Perez, "[Minimum-Cost Design of Auto-Scaling Server Farms Providing Reliability Guarantees](/PDFs/papers/journals/perez2025optimal.pdf)," in IEEE Open Journal of the Communications Society, doi: 10.1109/OJCOMS.2025.3586088 
+[3] **J. Perez-Valero**, P. Serrano, J. Garcia-Reinoso, A. Banchs and X. Costa-Perez, "[Minimum-Cost Design of Auto-Scaling Server Farms Providing Reliability Guarantees](/PDFs/papers/journals/perez2025optimal.pdf)," in IEEE Open Journal of the Communications Society, doi: 10.1109/OJCOMS.2025.3586088 <span class="jcr-badge">JCR Q1</span>
 
-[2] **Jesus Perez-Valero**, Jaime Garcia-Reinoso, Albert Banchs, Pablo Serrano, Jorge Ortin, Xavier Costa-Perez. "[Performance trade-offs of auto scaling schemes for NFV with reliability requirements](/PDFs/papers/journals/perez2023performance.pdf)". Computer Communications 2023. 
+[2] **Jesus Perez-Valero**, Jaime Garcia-Reinoso, Albert Banchs, Pablo Serrano, Jorge Ortin, Xavier Costa-Perez. "[Performance trade-offs of auto scaling schemes for NFV with reliability requirements](/PDFs/papers/journals/perez2023performance.pdf)". Computer Communications 2023. <span class="jcr-badge">JCR Q1</span>
 
-[1] **J. Perez-Valero**, A. Banchs, P. Serrano, J. Ortín, J. Garcia-Reinoso and X. Costa-Pérez, "[Energy-Aware Adaptive Scaling of Server Farms for NFV with Reliability Requirements](/PDFs/papers/journals/perez2023energy.pdf)," in IEEE Transactions on Mobile Computing, doi: 10.1109/TMC.2023.3288604. 
-
-<!-- [2] **Pérez-Valero, J.**; Garcia-Sanchez, A.-J.; Ruiz Marín, M.; Garcia-Haro , J. [A Prototype Framework Design for Assisting the Detection of Atrial Fibrillation Using a Generic Low-Cost Biomedical Sensor](/PDFs/papers/journals/perez2020prototype.pdf). Sensors 2020, 20, 896. 
-
-[1] **Pérez-Valero, J.**; Caballero Pintado, M.V.; Melgarejo, F.; García-Sánchez, A.-J.; Garcia-Haro, J.; García Córdoba, F.; García Córdoba, J.A.; Pinar, E.; García Alberola, A.; Matilla-García, M.; Curtin, P.; Arora, M.; Ruiz Marín, M. [Symbolic Recurrence Analysis of RR Interval to Detect Atrial Fibrillation](/PDFs/papers/journals/perez2019symbolic.pdf). J. Clin. Med. 2019, 8, 1840.  -->
+[1] **J. Perez-Valero**, A. Banchs, P. Serrano, J. Ortín, J. Garcia-Reinoso and X. Costa-Pérez, "[Energy-Aware Adaptive Scaling of Server Farms for NFV with Reliability Requirements](/PDFs/papers/journals/perez2023energy.pdf)," in IEEE Transactions on Mobile Computing, doi: 10.1109/TMC.2023.3288604. <span class="jcr-badge">JCR Q1</span> 
 
 
 <!-- ############### CONFERENCES AND WORKSHOPS  ############### -->
 <h1 style="margin-bottom: 0.2em;">Conferences and Workshops</h1>
 <hr style="border: none; border-top: 2px solid; margin: 0 0 10px 0;">
 
+[8] **J. Perez-Valero**, A. Gil-Martínez, J. Sarrazin, G. Valerio and A. Skarmeta, "[Agentic AI for Adaptive Direction-of-Arrival Estimation](/PDFs/papers/conferences/perez2026agentic.pdf)," 2026 International Conference on Indoor Positioning and Indoor Navigation (IPIN), Rome, Italy, 2026, pp. 1-8 
+
 [7] A. Gil-Martínez, **J. Perez-Valero**, J. A. López-Pastor, J. L. Gómez-Tornero and A. Skarmeta-Gómez, "[Ambiguity Resolution of Two Conformal Leaky-Wave Antennas via Deep Learning](/PDFs/papers/conferences/gil2025ambiguity.pdf)," 2025 International Conference on Indoor Positioning and Indoor Navigation (IPIN), Tampere, Finland, 2025, pp. 1-7
 
-[6] Giannopoulos, S. Spantideas, P. Trakadas, **J. Perez-Valero**, G. Garcia-Aviles and A. S. Gomez, "[AI-Driven Self-Healing in Cloud-Native 6G Networks Through Dynamic Server Scaling](/PDFs/papers/conferences/giannopoulos2025ai.pdf)," 2025 IEEE 11th International Conference on Network Softwarization (NetSoft), Budapest, Hungary, 2025, pp. 43-48
+[6] A. Giannopoulos, S. Spantideas, P. Trakadas, **J. Perez-Valero**, G. Garcia-Aviles and A. S. Gomez, "[AI-Driven Self-Healing in Cloud-Native 6G Networks Through Dynamic Server Scaling](/PDFs/papers/conferences/giannopoulos2025ai.pdf)," 2025 IEEE 11th International Conference on Network Softwarization (NetSoft), Budapest, Hungary, 2025, pp. 43-48
 
 [5] **J. Perez-Valero**, G. Garcia-Aviles, A. E. Giannopoulos, S. T. Spantideas, A. Skarmeta and S. Kukliński, "[Rethinking AI-Powered Service Orchestration: The Case for Decentralization](/PDFs/papers/conferences/perez2025rethinking.pdf)," 2025 IEEE 11th International Conference on Network Softwarization (NetSoft), Budapest, Hungary, 2025, pp. 13-18
 
