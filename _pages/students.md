@@ -8,8 +8,18 @@ redirect_from:
 ---
 
 <!-- ############### Prospective Students  ############### -->
-<div style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-left: 4px solid #334155; border-radius: 6px; padding: 14px 18px; margin-bottom: 1.6em; text-align: justify;">
-  <strong>Prospective Students:</strong> I am always looking for motivated students interested in pursuing a <strong>BSc/MSc Thesis (TFG/TFM)</strong> or a <strong>PhD</strong> on topics related to <a href="/research/">AI-driven wireless networks, 6G ISAC, and reconfigurable antennas</a>. If you are interested in working together, please send an email to <a href="mailto:jesus.perezvalero@um.es">jesus.perezvalero@um.es</a> briefly describing your interests along with your CV and academic transcript. 
+<div style="border: 1px solid #e2e8f0; border-left: 4px solid #15803d; border-radius: 4px; background-color: #ffffff; overflow: hidden; margin-bottom: 1.6em; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);">
+  <div style="background-color: #eef6f0; padding: 8px 16px; display: flex; align-items: center; gap: 8px; font-weight: 600; color: #334155; font-size: 0.96em; border-bottom: 1px solid #e4efe7;">
+    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
+      <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
+      <path d="M9 18h6"/>
+      <path d="M10 22h4"/>
+    </svg>
+    <span>Prospective Students</span>
+  </div>
+  <div style="padding: 14px 18px; text-align: justify;">
+    I am always looking for motivated students interested in pursuing a <strong>BSc/MSc Thesis (TFG/TFM)</strong> or a <strong>PhD</strong> on topics related to AI-driven wireless networks, 6G ISAC, and reconfigurable antennas. If you are interested in working together, please send an email to <a href="mailto:jesus.perezvalero@um.es">jesus.perezvalero@um.es</a> briefly describing your interests along with your CV and academic transcript.
+  </div>
 </div>
 
 <!-- ############### Current Students  ############### -->
