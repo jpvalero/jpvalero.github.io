@@ -15,20 +15,11 @@ My research bridges <strong>electromagnetics</strong>, <strong>wireless communic
 <h1 style="margin-bottom: 0.2em;">Current Research Lines</h1>
 <hr style="border: none; border-top: 2px solid; margin: 0 0 10px 0;">
 
-*   **Agentic AI and Online Learning for Wireless Networks**  
-    <p style="text-align: justify; margin-top: 4px;">
-    Scaling indoor 2D/3D localization and wireless sensing across dense multi-AP deployments faces severe airtime overhead, co-channel interference, and backhaul bottlenecks. We investigate decentralized <em>Agentic AI</em> architectures—grounded in Belief–Desire–Intention (BDI) autonomy loops, Value-of-Information communication gating, submodular active sensing, and game-theoretic coordination—together with Lyapunov-guided contextual multi-armed bandits. These frameworks empower edge Access Points to autonomously reconfigure antenna ports, frequency subbands, and heterogeneous baseband estimation algorithms in real time under strict QoS and localization guarantees without offline retraining.
-    </p>
+*   **Agentic AI and Online Learning for Wireless Networks.** Scaling indoor 2D/3D localization and wireless sensing across dense multi-AP deployments faces severe airtime overhead, co-channel interference, and backhaul bottlenecks. We investigate decentralized <em>Agentic AI</em> architectures to empower edge Access Points to autonomously reconfigure antenna ports, frequency subbands, and heterogeneous baseband estimation algorithms in real time under strict QoS and localization guarantees without offline retraining.
 
-*   **Energy Self-Sustainable ISAC**  
-    <p style="text-align: justify; margin-top: 4px;">
-    Next-generation 6G Internet of Everything (IoE) networks demand concurrent multi-user connectivity, high-precision spatial awareness, and perpetual battery-free device operation on hardware-frugal infrastructure. We develop mathematically grounded optimization and resource-allocation frameworks that unify Integrated Sensing and Communication (ISAC) with directional Wireless Power Transfer (WPT) over low-power frequency-dispersive antennas—jointly balancing communication throughput, localization accuracy, baseband computing overhead, and nonlinear RF energy harvesting to achieve two-sided infrastructure and device energy self-sustainability.
-    </p>
+*   **Energy Self-Sustainable ISAC.** Next-generation 6G Internet of Everything (IoE) networks demand concurrent multi-user connectivity, high-precision spatial awareness, and perpetual battery-free device operation on hardware-frugal infrastructure. We develop mathematically grounded optimization and resource-allocation frameworks based on ISAC scenarios. 
 
-*   **Reconfigurable Cold-Plasma Antennas and Quasi-Optical Plasma-Dome Architectures**  
-    <p style="text-align: justify; margin-top: 4px;">
-    Conventional planar phased arrays suffer severe wide-angle scan loss due to cosine aperture projection and active impedance mismatch, whereas static dielectric domes and PIN-diode metasurfaces introduce permanent broadside defocusing, nonlinear phase predistortion, and insertion losses. We explore plasma antennas and electronically tunable <em>cold-plasma</em> electromagnetic structures—specifically hybrid quasi-optical <em>plasma-dome</em> antennas formed by low-pressure ionized gas cavities. By dynamically switching and tuning the plasma electron density between an electromagnetically transparent un-ionized state (preserving zero broadside loss) and a dispersive sub-unity refractive-index regime, and modeling collisional wave propagation via unified ray-tracing and physical-optics formulations, these architectures achieve effective aperture magnification and continuous wide-angle beam steering for 6G ISAC hubs, radar, and satellite terminals.
-    </p>
+*   **Reconfigurable Cold-Plasma Antennas and Quasi-Optical Plasma-Dome Architectures.** Conventional planar phased arrays suffer severe wide-angle scan loss, while static dielectric lenses and metasurfaces introduce broadside defocusing and insertion losses. We explore plasma antennas and electronically tunable <em>cold-plasma</em> architectures that dynamically tune electron density to achieve zero-loss broadside transparency, aperture magnification, and continuous wide-angle beam steering for 6G ISAC. 
 
 
 <!-- ############### PROJECTS  ############### -->
